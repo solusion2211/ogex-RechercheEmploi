@@ -1,3 +1,8 @@
+info:
 Damien
 Rupteur
 Mathématicien
+
+hobby:
+escalade
+tir
